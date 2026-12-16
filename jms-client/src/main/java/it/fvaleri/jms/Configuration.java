@@ -9,7 +9,7 @@ import java.util.TreeMap;
 import java.util.UUID;
 import java.util.function.Function;
 
-import javax.jms.DeliveryMode;
+import jakarta.jms.DeliveryMode;
 
 public class Configuration {
     private static final Properties PROPS = loadConfigurationFile();
